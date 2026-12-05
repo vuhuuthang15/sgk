@@ -20,7 +20,7 @@
     "cf:deploy": "npm run build && npx wrangler pages deploy dist --project-name sgk --branch main"
   },
   "dependencies": {
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^5.0.0",
